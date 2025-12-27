@@ -36,7 +36,6 @@ Edit `src/main/resources/application.properties` and add your bot credentials:
 ```properties
 # Telegram Bot Configuration
 telegram.bot.token=YOUR_BOT_TOKEN_HERE
-telegram.bot.chatId=YOUR_CHAT_ID_HERE
 telegram.bot.api.url=https://api.telegram.org/bot
 
 # Webhook Security Configuration (Optional)
@@ -46,7 +45,6 @@ telegram.bot.webhook.secret=YOUR_SECRET_TOKEN_HERE
 
 **Configuration Options:**
 - `telegram.bot.token`: Your bot token from BotFather (required)
-- `telegram.bot.chatId`: Your chat ID (required for testing)
 - `telegram.bot.api.url`: Telegram Bot API base URL (default: https://api.telegram.org/bot)
 - `telegram.bot.webhook.secret`: Secret token for webhook security (optional, recommended for production)
 

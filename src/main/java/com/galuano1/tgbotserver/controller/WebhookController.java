@@ -19,10 +19,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class WebhookController {
     
     private static final Logger logger = LoggerFactory.getLogger(WebhookController.class);
-    
-    @Value("${telegram.bot.chatId}")
-    private String configuredChatId;
-    
+
     @Autowired
     private TelegramService telegramService;
     
